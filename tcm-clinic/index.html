@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZenRoot TCM Clinic | Holistic Healing for Modern Life</title>
+  <meta name="description" content="Professional Traditional Chinese Medicine clinic offering acupuncture, cupping therapy, herbal medicine, and specialized wellness programs." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;700&family=Sarabun:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVIGATION ═══════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-zh">禅根</span>
+        <span class="logo-en">ZenRoot <em>TCM Clinic</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#programs" data-i18n="nav.programs">Programs</a></li>
+        <li><a href="#about" data-i18n="nav.doctors">Our Doctors</a></li>
+        <li><a href="#testimonials" data-i18n="nav.stories">Stories</a></li>
+        <li><a href="#blog" data-i18n="nav.education">Education</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="#booking" class="btn-nav-book" data-i18n="nav.bookNow">Book Now</a></li>
+      </ul>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
+        <button class="lang-btn" data-lang="th" aria-label="ภาษาไทย">ไทย</button>
+        <button class="lang-btn" data-lang="zh" aria-label="中文">中文</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <p class="hero-tag"><span class="dot"></span> <span data-i18n="hero.tag">Traditional · Evidence-Based · Compassionate</span></p>
+      <h1 class="hero-title">
+        <span data-i18n="hero.title">Holistic Healing</span><br />
+        <span class="hero-title-accent" data-i18n="hero.titleAccent">for Modern Life</span>
+      </h1>
+      <p class="hero-subtitle" data-i18n-html="hero.subtitle">
+        Rooted in 3,000 years of wisdom. Guided by modern science.<br />
+        We restore balance — body, mind, and spirit.
+      </p>
+      <div class="hero-cta">
+        <a href="#booking" class="btn btn-primary btn-lg">
+          <i class="fas fa-calendar-check"></i> <span data-i18n="hero.bookBtn">Book a Consultation</span>
+        </a>
+        <a href="#services" class="btn btn-ghost btn-lg" data-i18n="hero.exploreBtn">Explore Treatments</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>15+</strong><span data-i18n="hero.stat1">Years of Practice</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>8,000+</strong><span data-i18n="hero.stat2">Patients Helped</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>98%</strong><span data-i18n="hero.stat3">Satisfaction Rate</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span data-i18n="hero.scroll">Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TRUST BAR ═══════════════════════════ -->
+  <section class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-item">
+        <i class="fas fa-certificate"></i>
+        <span data-i18n="trust.moh">Ministry of Health Certified</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-user-md"></i>
+        <span data-i18n="trust.practitioners">Licensed TCM Practitioners</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-shield-alt"></i>
+        <span data-i18n="trust.insurance">Insurance Accepted</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-leaf"></i>
+        <span data-i18n="trust.gmp">GMP-Certified Herbal Pharmacy</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-star"></i>
+        <span data-i18n="trust.rating">4.9 ★ Google Rating</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CORE SERVICES ═══════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="services.tag">Core Treatments</p>
+        <h2 class="section-title" data-i18n-html="services.title">Ancient Arts,<br />Modern Precision</h2>
+        <p class="section-subtitle" data-i18n="services.subtitle">Each treatment is tailored to your unique constitution — no two patients receive identical care.</p>
+      </div>
+
+      <!-- ACUPUNCTURE -->
+      <div class="service-block" id="acupuncture">
+        <div class="service-visual">
+          <div class="service-img-wrap">
+            <div class="service-img acupuncture-img">
+              <div class="img-placeholder">
+                <i class="fas fa-spa"></i>
+                <span data-i18n="acu.title">Acupuncture Treatment</span>
+              </div>
+            </div>
+            <div class="service-badge" data-i18n="acu.badge">Most Popular</div>
+          </div>
+          <div class="service-meridian-chart">
+            <svg viewBox="0 0 120 200" class="meridian-svg">
+              <ellipse cx="60" cy="25" rx="18" ry="22" fill="none" stroke="#7D9B76" stroke-width="1.5"/>
+              <line x1="60" y1="47" x2="60" y2="100" stroke="#7D9B76" stroke-width="1.5"/>
+              <line x1="60" y1="65" x2="30" y2="90" stroke="#7D9B76" stroke-width="1.5"/>
+              <line x1="60" y1="65" x2="90" y2="90" stroke="#7D9B76" stroke-width="1.5"/>
+              <line x1="60" y1="100" x2="40" y2="155" stroke="#7D9B76" stroke-width="1.5"/>
+              <line x1="60" y1="100" x2="80" y2="155" stroke="#7D9B76" stroke-width="1.5"/>
+              <circle cx="60" cy="55" r="3" fill="#C4956A"/>
+              <circle cx="45" cy="72" r="3" fill="#C4956A"/>
+              <circle cx="75" cy="72" r="3" fill="#C4956A"/>
+              <circle cx="60" cy="90" r="3" fill="#C4956A"/>
+              <circle cx="50" cy="115" r="3" fill="#C4956A"/>
+              <circle cx="70" cy="115" r="3" fill="#C4956A"/>
+              <circle cx="45" cy="138" r="3" fill="#C4956A"/>
+              <circle cx="75" cy="138" r="3" fill="#C4956A"/>
+              <text x="60" y="185" text-anchor="middle" fill="#7D9B76" font-size="9" font-family="Inter" data-i18n="acu.meridianLabel">Meridian Points</text>
+            </svg>
+          </div>
+        </div>
+        <div class="service-content">
+          <div class="service-icon-wrap"><i class="fas fa-spa"></i></div>
+          <h3 data-i18n="acu.title">Acupuncture Therapy</h3>
+          <p class="service-lead" data-i18n-html="acu.lead">Restore the flow of <em>Qi</em> (vital energy) through scientifically validated meridian stimulation — reducing pain and promoting deep healing.</p>
+          <div class="service-details">
+            <div class="detail-card">
+              <h4><i class="fas fa-route"></i> <span data-i18n="acu.h4a">How Meridians Work</span></h4>
+              <p data-i18n="acu.p1">Your body has 12 primary meridian channels — energy highways connecting organs, muscles, and tissues. When Qi stagnates, pain and illness arise. Our certified practitioners insert ultra-fine needles at precisely mapped acupoints to clear blockages and restore balance.</p>
+            </div>
+            <div class="detail-card">
+              <h4><i class="fas fa-heart-pulse"></i> <span data-i18n="acu.h4b">Conditions We Address</span></h4>
+              <ul class="service-list">
+                <li data-i18n="acu.c1">Chronic back, neck &amp; joint pain</li>
+                <li data-i18n="acu.c2">Migraines &amp; tension headaches</li>
+                <li data-i18n="acu.c3">Anxiety, stress &amp; insomnia</li>
+                <li data-i18n="acu.c4">Digestive disorders &amp; IBS</li>
+                <li data-i18n="acu.c5">Hormonal imbalances</li>
+                <li data-i18n="acu.c6">Post-operative recovery</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-science">
+            <i class="fas fa-microscope"></i>
+            <p data-i18n-html="acu.science"><strong>Evidence-based:</strong> Clinical studies show acupuncture increases endorphin release by up to 27% and modulates the autonomic nervous system for lasting pain relief.</p>
+          </div>
+          <div class="service-meta">
+            <span class="meta-item"><i class="fas fa-clock"></i> <span data-i18n="acu.time">45–60 min</span></span>
+            <span class="meta-item"><i class="fas fa-tag"></i> <span data-i18n="acu.price">From ฿1,200</span></span>
+            <span class="meta-item"><i class="fas fa-redo"></i> <span data-i18n="acu.sessions">6-session packages available</span></span>
+          </div>
+          <a href="#booking" class="btn btn-primary">
+            <span data-i18n="acu.btn">Book Acupuncture</span> <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- CUPPING -->
+      <div class="service-block reverse" id="cupping">
+        <div class="service-visual">
+          <div class="service-img-wrap">
+            <div class="service-img cupping-img">
+              <div class="img-placeholder">
+                <i class="fas fa-wind"></i>
+                <span data-i18n="cup.title">Cupping Therapy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="service-content">
+          <div class="service-icon-wrap"><i class="fas fa-wind"></i></div>
+          <h3 data-i18n="cup.title">Cupping Therapy</h3>
+          <p class="service-lead" data-i18n="cup.lead">Harness the power of therapeutic suction to accelerate detoxification, release fascia, and restore peak muscle performance.</p>
+          <div class="service-details">
+            <div class="detail-card">
+              <h4><i class="fas fa-recycle"></i> <span data-i18n="cup.h4a">Detox &amp; Recovery</span></h4>
+              <p data-i18n="cup.p1">Our glass and silicone cups create negative pressure that lifts soft tissue, dramatically increasing local blood circulation. This flushes metabolic waste, lactic acid, and inflammatory markers from deep muscle layers — offering relief that massage cannot reach.</p>
+            </div>
+            <div class="detail-card">
+              <h4><i class="fas fa-dumbbell"></i> <span data-i18n="cup.h4b">Muscle Recovery Benefits</span></h4>
+              <ul class="service-list">
+                <li data-i18n="cup.c1">Deep myofascial release</li>
+                <li data-i18n="cup.c2">Reduced DOMS after intense workouts</li>
+                <li data-i18n="cup.c3">Improved range of motion</li>
+                <li data-i18n="cup.c4">Scar tissue breakdown</li>
+                <li data-i18n="cup.c5">Enhanced lymphatic drainage</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-types">
+            <span class="type-chip" data-i18n="cup.type1">Dry Cupping</span>
+            <span class="type-chip" data-i18n="cup.type2">Wet Cupping</span>
+            <span class="type-chip" data-i18n="cup.type3">Fire Cupping</span>
+            <span class="type-chip" data-i18n="cup.type4">Flash Cupping</span>
+          </div>
+          <div class="service-meta">
+            <span class="meta-item"><i class="fas fa-clock"></i> <span data-i18n="cup.time">30–45 min</span></span>
+            <span class="meta-item"><i class="fas fa-tag"></i> <span data-i18n="cup.price">From ฿900</span></span>
+            <span class="meta-item"><i class="fas fa-info-circle"></i> <span data-i18n="cup.note">Marks fade in 7–10 days</span></span>
+          </div>
+          <a href="#booking" class="btn btn-primary">
+            <span data-i18n="cup.btn">Book Cupping</span> <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- HERBAL MEDICINE -->
+      <div class="service-block" id="herbal">
+        <div class="service-visual">
+          <div class="service-img-wrap">
+            <div class="service-img herbal-img">
+              <div class="img-placeholder">
+                <i class="fas fa-leaf"></i>
+                <span data-i18n="herb.title">Chinese Herbal Medicine</span>
+              </div>
+            </div>
+          </div>
+          <div class="herb-icons">
+            <div class="herb-chip"><i class="fas fa-seedling"></i> Astragalus</div>
+            <div class="herb-chip"><i class="fas fa-seedling"></i> Ginseng</div>
+            <div class="herb-chip"><i class="fas fa-seedling"></i> Reishi</div>
+            <div class="herb-chip"><i class="fas fa-seedling"></i> Dong Quai</div>
+            <div class="herb-chip"><i class="fas fa-seedling"></i> Licorice Root</div>
+          </div>
+        </div>
+        <div class="service-content">
+          <div class="service-icon-wrap"><i class="fas fa-mortar-pestle"></i></div>
+          <h3 data-i18n="herb.title">Chinese Herbal Medicine</h3>
+          <p class="service-lead" data-i18n="herb.lead">Bespoke herbal prescriptions formulated for your individual constitution — precise, potent, and GMP-certified for purity and safety.</p>
+          <div class="service-details">
+            <div class="detail-card">
+              <h4><i class="fas fa-flask"></i> <span data-i18n="herb.h4a">Bespoke Prescriptions</span></h4>
+              <p data-i18n="herb.p1">After a thorough diagnostic consultation — pulse reading, tongue analysis, and health history — your doctor composes a formula from our in-house pharmacy of 300+ premium herbs. Each prescription evolves as your condition improves.</p>
+            </div>
+            <div class="detail-card">
+              <h4><i class="fas fa-capsules"></i> <span data-i18n="herb.h4b">Extract Powder Convenience</span></h4>
+              <p data-i18n="herb.p2">Our concentrated extract powders dissolve instantly in warm water — all the potency of raw decoctions without hours of preparation. Lab-tested for heavy metals, pesticides, and microbial contaminants.</p>
+            </div>
+          </div>
+          <div class="formula-types">
+            <div class="formula-card">
+              <i class="fas fa-fire"></i>
+              <h5 data-i18n="herb.f1">Raw Decoction</h5>
+              <p data-i18n="herb.f1sub">Traditional &amp; most potent</p>
+            </div>
+            <div class="formula-card">
+              <i class="fas fa-blender"></i>
+              <h5 data-i18n="herb.f2">Extract Granules</h5>
+              <p data-i18n="herb.f2sub">Convenient daily dosing</p>
+            </div>
+            <div class="formula-card">
+              <i class="fas fa-pills"></i>
+              <h5 data-i18n="herb.f3">Patent Pills</h5>
+              <p data-i18n="herb.f3sub">Travel-friendly classics</p>
+            </div>
+          </div>
+          <div class="service-meta">
+            <span class="meta-item"><i class="fas fa-clock"></i> <span data-i18n="herb.time">Consult: 45 min</span></span>
+            <span class="meta-item"><i class="fas fa-tag"></i> <span data-i18n="herb.price">From ฿1,500 / formula</span></span>
+          </div>
+          <a href="#booking" class="btn btn-primary">
+            <span data-i18n="herb.btn">Book Herbal Consult</span> <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SPECIALIZED PROGRAMS ═══════════════════════════ -->
+  <section class="programs" id="programs">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-tag" data-i18n="prog.tag">Specialized Programs</p>
+        <h2 class="section-title" data-i18n-html="prog.title">Targeted Healing<br />Pathways</h2>
+        <p class="section-subtitle" data-i18n="prog.subtitle">Comprehensive multi-modal programs combining acupuncture, herbs, and lifestyle coaching.</p>
+      </div>
+      <div class="programs-grid">
+
+        <div class="program-card" data-program="office">
+          <div class="program-icon"><i class="fas fa-laptop-medical"></i></div>
+          <div class="program-badge" data-i18n="prog.office.badge">Most Requested</div>
+          <h3 data-i18n="prog.office.title">Office Syndrome</h3>
+          <p class="program-desc" data-i18n="prog.office.desc">Comprehensive rehabilitation for desk workers suffering from chronic neck pain, upper back tension, carpal tunnel, eye strain, and tech-neck posture damage.</p>
+          <ul class="program-features">
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.office.f1">Trigger point acupuncture</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.office.f2">Cupping for thoracic release</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.office.f3">Ergonomic consultation</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.office.f4">Qi-Gong movement prescription</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.office.f5">Anti-inflammatory herbal formula</span></li>
+          </ul>
+          <div class="program-duration">
+            <span><i class="fas fa-calendar-alt"></i> <span data-i18n="prog.office.duration">8-week program</span></span>
+            <span><i class="fas fa-tag"></i> <span data-i18n="prog.office.price">From ฿8,500</span></span>
+          </div>
+          <a href="#booking" class="btn btn-outline btn-block" data-i18n="prog.office.btn">Learn More &amp; Book</a>
+        </div>
+
+        <div class="program-card featured" data-program="fertility">
+          <div class="program-icon"><i class="fas fa-baby"></i></div>
+          <div class="program-badge featured-badge" data-i18n="prog.fertility.badge">Specialized Care</div>
+          <h3 data-i18n="prog.fertility.title">Fertility Support</h3>
+          <p class="program-desc" data-i18n="prog.fertility.desc">A holistic program supporting natural conception and IVF success — balancing hormones, improving uterine blood flow, and reducing stress through the fertility journey.</p>
+          <ul class="program-features">
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.fertility.f1">Hormonal balance acupuncture</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.fertility.f2">Uterine warming moxibustion</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.fertility.f3">Sperm quality herbal support</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.fertility.f4">IVF pre/post transfer protocol</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.fertility.f5">Nutritional TCM guidance</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.fertility.f6">Emotional support sessions</span></li>
+          </ul>
+          <div class="program-duration">
+            <span><i class="fas fa-calendar-alt"></i> <span data-i18n="prog.fertility.duration">3–6 month program</span></span>
+            <span><i class="fas fa-tag"></i> <span data-i18n="prog.fertility.price">From ฿15,000</span></span>
+          </div>
+          <a href="#booking" class="btn btn-primary btn-block" data-i18n="prog.fertility.btn">Begin Your Journey</a>
+        </div>
+
+        <div class="program-card" data-program="antiaging">
+          <div class="program-icon"><i class="fas fa-spa"></i></div>
+          <div class="program-badge" data-i18n="prog.aging.badge">Luxury Wellness</div>
+          <h3 data-i18n="prog.aging.title">Anti-Aging Program</h3>
+          <p class="program-desc" data-i18n="prog.aging.desc">Rejuvenate from within using time-honored Jing (essence) cultivation techniques combined with modern cosmetic acupuncture for radiant skin and vitality.</p>
+          <ul class="program-features">
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.aging.f1">Facial cosmetic acupuncture</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.aging.f2">Gua Sha lymphatic sculpting</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.aging.f3">Kidney Jing tonifying herbs</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.aging.f4">Collagen-boosting protocol</span></li>
+            <li><i class="fas fa-check-circle"></i> <span data-i18n="prog.aging.f5">Anti-inflammatory lifestyle plan</span></li>
+          </ul>
+          <div class="program-duration">
+            <span><i class="fas fa-calendar-alt"></i> <span data-i18n="prog.aging.duration">12-session program</span></span>
+            <span><i class="fas fa-tag"></i> <span data-i18n="prog.aging.price">From ฿18,000</span></span>
+          </div>
+          <a href="#booking" class="btn btn-outline btn-block" data-i18n="prog.aging.btn">Book Consultation</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT US ═══════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="about.tag">Our Practitioners</p>
+        <h2 class="section-title" data-i18n-html="about.title">Meet Your<br />Healing Team</h2>
+        <p class="section-subtitle" data-i18n="about.subtitle">Our doctors combine classical TCM training with modern medical understanding to deliver safe, effective, personalized care.</p>
+      </div>
+      <div class="doctors-grid">
+
+        <div class="doctor-card">
+          <div class="doctor-photo">
+            <div class="photo-placeholder"><i class="fas fa-user-md"></i></div>
+            <div class="doctor-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Chen Wei-Lin</h3>
+            <p class="doctor-title" data-i18n="dr.chen.title">Chief TCM Physician · Acupuncture Specialist</p>
+            <p class="doctor-bio" data-i18n="dr.chen.bio">With 18 years of clinical experience spanning Beijing, Taiwan, and Southeast Asia, Dr. Chen specializes in pain management and neurological conditions. Her integrative approach blends classical pulse diagnosis with evidence-based protocols.</p>
+            <div class="doctor-certs">
+              <span class="cert-badge"><i class="fas fa-graduation-cap"></i> M.D. (TCM) Beijing</span>
+              <span class="cert-badge"><i class="fas fa-certificate"></i> NCCAOM Certified</span>
+              <span class="cert-badge"><i class="fas fa-award"></i> <span data-i18n="cert.pain">Pain Mgmt. Fellowship</span></span>
+            </div>
+            <div class="doctor-specialties">
+              <strong data-i18n="dr.specializes">Specializes in:</strong>
+              <p data-i18n="dr.chen.specialties">Chronic pain · Migraine · Post-stroke recovery · Insomnia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-photo">
+            <div class="photo-placeholder"><i class="fas fa-user-md"></i></div>
+            <div class="doctor-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Liang Ming-Xiu</h3>
+            <p class="doctor-title" data-i18n="dr.liang.title">Senior Herbalist · Fertility &amp; Women's Health</p>
+            <p class="doctor-bio" data-i18n="dr.liang.bio">Dr. Liang is internationally recognized for her work in reproductive medicine and women's health. She has helped hundreds of couples achieve successful pregnancies and works closely with IVF clinics throughout the region.</p>
+            <div class="doctor-certs">
+              <span class="cert-badge"><i class="fas fa-graduation-cap"></i> M.Sc. TCM Shanghai</span>
+              <span class="cert-badge"><i class="fas fa-certificate"></i> Reproductive Medicine</span>
+              <span class="cert-badge"><i class="fas fa-award"></i> Herbology Board Cert.</span>
+            </div>
+            <div class="doctor-specialties">
+              <strong data-i18n="dr.specializes">Specializes in:</strong>
+              <p data-i18n="dr.liang.specialties">Fertility · PCOS · Endometriosis · Menopause · Postpartum care</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-photo">
+            <div class="photo-placeholder"><i class="fas fa-user-md"></i></div>
+            <div class="doctor-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Tanaka Hiroshi</h3>
+            <p class="doctor-title" data-i18n="dr.tanaka.title">TCM Sports Medicine · Cupping Specialist</p>
+            <p class="doctor-bio" data-i18n="dr.tanaka.bio">Formerly the TCM physician for a regional athletics team, Dr. Tanaka brings elite sports medicine expertise to everyday patients. He integrates cupping, Tui Na, and electro-acupuncture for rapid musculoskeletal recovery.</p>
+            <div class="doctor-certs">
+              <span class="cert-badge"><i class="fas fa-graduation-cap"></i> B.Sc. Kinesiology</span>
+              <span class="cert-badge"><i class="fas fa-certificate"></i> TCM License (MOH)</span>
+              <span class="cert-badge"><i class="fas fa-award"></i> Sports Med. Diploma</span>
+            </div>
+            <div class="doctor-specialties">
+              <strong data-i18n="dr.specializes">Specializes in:</strong>
+              <p data-i18n="dr.tanaka.specialties">Sports injuries · Office syndrome · Anti-aging · Skin health</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TESTIMONIALS ═══════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-tag" data-i18n="testi.tag">Patient Stories</p>
+        <h2 class="section-title" data-i18n-html="testi.title">Real People,<br />Real Healing</h2>
+      </div>
+      <div class="testimonials-slider" id="testimonialSlider">
+        <div class="testimonials-track" id="testimonialTrack">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"After 3 years of chronic lower back pain and failed physiotherapy, 6 sessions of acupuncture with Dr. Chen changed my life. I returned to hiking within 2 months. I genuinely wish I had found ZenRoot sooner."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+              <div class="author-info">
+                <strong>Sarah M.</strong>
+                <span data-i18n="testi.role.patient1">Chronic Back Pain Patient</span>
+                <span class="verified"><i class="fas fa-check-circle"></i> <span data-i18n="testi.verified">Verified Patient</span></span>
+              </div>
+            </div>
+            <div class="testimonial-treatment" data-i18n="testi.tx1">Acupuncture · 6-session package</div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"Dr. Liang's fertility program was the missing piece. After two failed IVF cycles elsewhere, we added TCM support and the third transfer worked. Our daughter is now 18 months old. Words cannot express our gratitude."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+              <div class="author-info">
+                <strong>Priya &amp; Amit K.</strong>
+                <span data-i18n="testi.role.patient2">Fertility Program</span>
+                <span class="verified"><i class="fas fa-check-circle"></i> <span data-i18n="testi.verified">Verified Patient</span></span>
+              </div>
+            </div>
+            <div class="testimonial-treatment" data-i18n="testi.tx2">Fertility Support Program</div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"I was skeptical about cupping but Dr. Tanaka explained everything so clearly. The relief I got from my marathon training soreness was remarkable — better than any ice bath or sports massage I've tried."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+              <div class="author-info">
+                <strong>James T.</strong>
+                <span data-i18n="testi.role.patient3">Marathon Runner, 34</span>
+                <span class="verified"><i class="fas fa-check-circle"></i> <span data-i18n="testi.verified">Verified Patient</span></span>
+              </div>
+            </div>
+            <div class="testimonial-treatment" data-i18n="testi.tx3">Cupping Therapy · Sports Recovery</div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The Office Syndrome program transformed my relationship with my desk job. No more morning stiffness, my migraines are gone, and I actually have energy at the end of the day. The herbal formula tastes surprisingly pleasant!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+              <div class="author-info">
+                <strong>Nattakarn W.</strong>
+                <span data-i18n="testi.role.patient4">Software Engineer, 29</span>
+                <span class="verified"><i class="fas fa-check-circle"></i> <span data-i18n="testi.verified">Verified Patient</span></span>
+              </div>
+            </div>
+            <div class="testimonial-treatment" data-i18n="testi.tx4">Office Syndrome Program</div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The Anti-Aging facial acupuncture program is incredible. My skin looks visibly lifted and more radiant after 8 sessions. People keep asking if I've 'had something done' — and technically I have, just completely naturally!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+              <div class="author-info">
+                <strong>Michelle L.</strong>
+                <span data-i18n="testi.role.patient5">Business Executive, 48</span>
+                <span class="verified"><i class="fas fa-check-circle"></i> <span data-i18n="testi.verified">Verified Patient</span></span>
+              </div>
+            </div>
+            <div class="testimonial-treatment" data-i18n="testi.tx5">Anti-Aging Program</div>
+          </div>
+
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="testimonialPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn next" id="testimonialNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div class="google-rating-bar">
+        <div class="google-logo"><i class="fab fa-google"></i> Reviews</div>
+        <div class="rating-display">
+          <span class="rating-number">4.9</span>
+          <div class="rating-stars">★★★★★</div>
+          <span class="rating-count" data-i18n="testi.based">Based on 312 reviews</span>
+        </div>
+        <a href="#" class="btn btn-outline btn-sm" data-i18n="testi.allReviews">Read All Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BOOKING SYSTEM ═══════════════════════════ -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="booking-layout">
+        <div class="booking-info">
+          <p class="section-tag" data-i18n="book.tag">Appointments</p>
+          <h2 data-i18n-html="book.title">Book Your<br />Consultation</h2>
+          <p data-i18n="book.desc">Your healing journey begins with a comprehensive 45-minute initial consultation where we assess your constitution, health history, and goals.</p>
+          <div class="booking-features">
+            <div class="booking-feature">
+              <i class="fas fa-user-check"></i>
+              <div>
+                <strong data-i18n="book.f1title">Personalized Assessment</strong>
+                <p data-i18n="book.f1sub">Pulse &amp; tongue diagnosis included</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <i class="fas fa-notes-medical"></i>
+              <div>
+                <strong data-i18n="book.f2title">Treatment Plan</strong>
+                <p data-i18n="book.f2sub">Custom roadmap for your condition</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <strong data-i18n="book.f3title">Flexible Scheduling</strong>
+                <p data-i18n="book.f3sub">Mon–Sat, 9am–7pm · Emergency slots available</p>
+              </div>
+            </div>
+          </div>
+          <div class="booking-contact-alt">
+            <p data-i18n="book.prefer">Prefer to speak with us first?</p>
+            <a href="tel:+66917458589" class="btn btn-ghost btn-sm"><i class="fas fa-phone"></i> 091-745-8589</a>
+            <a href="https://wa.me/66917458589?text=Hello%20ZenRoot%20TCM%2C%20I'd%20like%20to%20book%20an%20appointment." class="btn btn-ghost btn-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <h3 data-i18n="book.formTitle">Request Appointment</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName" data-i18n="book.firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" data-i18n-placeholder="book.firstName.ph" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName" data-i18n="book.lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" data-i18n-placeholder="book.lastName.ph" placeholder="Your last name" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone" data-i18n="book.phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" data-i18n-placeholder="book.phone.ph" placeholder="091-745-8589" required />
+              </div>
+              <div class="form-group">
+                <label for="email" data-i18n="book.email">Email</label>
+                <input type="email" id="email" name="email" data-i18n-placeholder="book.email.ph" placeholder="your@email.com" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service" data-i18n="book.service">Service of Interest *</label>
+              <select id="service" name="service" required>
+                <option value="" data-i18n="book.selectService">Select a service…</option>
+                <optgroup data-i18n-label="book.individual" label="Individual Treatments">
+                  <option value="acupuncture" data-i18n="opt.acupuncture">Acupuncture</option>
+                  <option value="cupping" data-i18n="opt.cupping">Cupping Therapy</option>
+                  <option value="herbal" data-i18n="opt.herbal">Chinese Herbal Medicine</option>
+                  <option value="moxibustion" data-i18n="opt.moxibustion">Moxibustion</option>
+                  <option value="tuina" data-i18n="opt.tuina">Tui Na Massage</option>
+                  <option value="guasha" data-i18n="opt.guasha">Gua Sha</option>
+                </optgroup>
+                <optgroup data-i18n-label="book.programs" label="Specialized Programs">
+                  <option value="office" data-i18n="opt.office">Office Syndrome Program</option>
+                  <option value="fertility" data-i18n="opt.fertility">Fertility Support Program</option>
+                  <option value="antiaging" data-i18n="opt.antiaging">Anti-Aging Program</option>
+                </optgroup>
+                <option value="consultation" data-i18n="opt.consult">General Consultation (Unsure)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="preferredDate" data-i18n="book.date">Preferred Date *</label>
+                <input type="date" id="preferredDate" name="preferredDate" required />
+              </div>
+              <div class="form-group">
+                <label for="preferredTime" data-i18n="book.time">Preferred Time *</label>
+                <select id="preferredTime" name="preferredTime" required>
+                  <option value="" data-i18n="book.selectTime">Select time…</option>
+                  <option value="09:00">09:00 AM</option>
+                  <option value="10:00">10:00 AM</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="13:00">01:00 PM</option>
+                  <option value="14:00">02:00 PM</option>
+                  <option value="15:00">03:00 PM</option>
+                  <option value="16:00">04:00 PM</option>
+                  <option value="17:00">05:00 PM</option>
+                  <option value="18:00">06:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="book.notes">Health Concerns / Notes</label>
+              <textarea id="message" name="message" rows="3" data-i18n-placeholder="book.notesPlaceholder" placeholder="Briefly describe your main health concerns or questions…"></textarea>
+            </div>
+            <div class="form-group form-check">
+              <label class="checkbox-label">
+                <input type="checkbox" id="newPatient" name="newPatient" />
+                <span class="checkmark"></span>
+                <span data-i18n="book.newPatient">I am a new patient</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn">
+              <i class="fas fa-calendar-check"></i> <span data-i18n="book.submitBtn">Confirm Appointment Request</span>
+            </button>
+            <p class="form-note"><i class="fas fa-lock"></i> <span data-i18n="book.privacyNote">Your information is private and secure. We will confirm within 24 hours.</span></p>
+          </form>
+          <div class="booking-success" id="bookingSuccess" hidden>
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 data-i18n="book.successTitle">Appointment Requested!</h3>
+            <p><span data-i18n="book.successGreet">Thank you,</span> <span id="successName"></span>. <span data-i18n="book.successMsg">Our team will contact you within a few hours to confirm your appointment. Check your WhatsApp or email.</span></p>
+            <a href="#services" class="btn btn-outline" data-i18n="book.backBtn">Explore Our Services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BLOG / EDUCATION ═══════════════════════════ -->
+  <section class="blog" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="blog.tag">TCM Education Hub</p>
+        <h2 class="section-title" data-i18n-html="blog.title">Learn &amp;<br />Understand</h2>
+        <p class="section-subtitle" data-i18n="blog.subtitle">Evidence-based articles and videos to deepen your understanding of Traditional Chinese Medicine.</p>
+      </div>
+      <div class="blog-search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" id="blogSearch" data-i18n-placeholder="blog.searchPh" placeholder="Search topics: insomnia, fertility, cupping, stress…" />
+        <button class="btn btn-primary btn-sm" id="blogSearchBtn" data-i18n="blog.searchBtn">Search</button>
+      </div>
+      <div class="blog-filter">
+        <button class="filter-btn active" data-filter="all" data-i18n="blog.filterAll">All</button>
+        <button class="filter-btn" data-filter="acupuncture" data-i18n="blog.filterAcu">Acupuncture</button>
+        <button class="filter-btn" data-filter="herbs" data-i18n="blog.filterHerbs">Herbal Medicine</button>
+        <button class="filter-btn" data-filter="wellness" data-i18n="blog.filterWellness">Wellness</button>
+        <button class="filter-btn" data-filter="research" data-i18n="blog.filterResearch">Research</button>
+      </div>
+      <div class="blog-grid" id="blogGrid">
+
+        <article class="blog-card" data-category="acupuncture">
+          <div class="blog-img-wrap">
+            <div class="blog-img-placeholder"><i class="fas fa-brain"></i></div>
+            <span class="blog-cat" data-i18n="blog.filterAcu">Acupuncture</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date"><i class="fas fa-calendar"></i> April 28, 2025</span>
+            <h4><a href="#blog" data-i18n="blog.a1.title">How Acupuncture Rewires Your Brain's Pain Response</a></h4>
+            <p data-i18n="blog.a1.desc">New neuroimaging studies reveal how acupuncture modulates the default mode network and reduces chronic pain sensitization at the neurological level.</p>
+            <a href="#blog" class="blog-read-more"><span data-i18n="blog.readMore">Read Article</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="wellness">
+          <div class="blog-img-wrap">
+            <div class="blog-img-placeholder"><i class="fas fa-moon"></i></div>
+            <span class="blog-cat" data-i18n="blog.filterWellness">Wellness</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date"><i class="fas fa-calendar"></i> April 15, 2025</span>
+            <h4><a href="#blog" data-i18n="blog.a2.title">TCM for Insomnia: Beyond Counting Sheep</a></h4>
+            <p data-i18n="blog.a2.desc">Discover how Heart-Kidney disharmony — a core TCM pattern — maps onto modern sleep science, and which acupuncture points and herbs restore restorative sleep.</p>
+            <a href="#blog" class="blog-read-more"><span data-i18n="blog.readMore">Read Article</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card featured-blog" data-category="research">
+          <div class="blog-img-wrap">
+            <div class="blog-img-placeholder"><i class="fas fa-microscope"></i></div>
+            <span class="blog-cat" data-i18n="blog.filterResearch">Research</span>
+            <span class="blog-new" data-i18n="blog.new">New</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date"><i class="fas fa-calendar"></i> May 2, 2025</span>
+            <h4><a href="#blog" data-i18n="blog.a3.title">2025 Meta-Analysis: Acupuncture vs. Pharmaceutical Pain Relief</a></h4>
+            <p data-i18n="blog.a3.desc">A landmark review of 54 RCTs across 13,000 patients confirms acupuncture's superiority for chronic musculoskeletal pain with significantly fewer adverse effects.</p>
+            <a href="#blog" class="blog-read-more"><span data-i18n="blog.readMore">Read Article</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="herbs">
+          <div class="blog-img-wrap">
+            <div class="blog-img-placeholder"><i class="fas fa-seedling"></i></div>
+            <span class="blog-cat" data-i18n="blog.filterHerbs">Herbal Medicine</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date"><i class="fas fa-calendar"></i> March 30, 2025</span>
+            <h4><a href="#blog" data-i18n="blog.a4.title">Adaptogens in TCM: Ashwagandha vs. Astragalus for Stress</a></h4>
+            <p data-i18n="blog.a4.desc">Both are celebrated stress adaptogens, but their mechanisms differ significantly. Understanding which suits your constitution can make all the difference.</p>
+            <a href="#blog" class="blog-read-more"><span data-i18n="blog.readMore">Read Article</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="wellness">
+          <div class="blog-img-wrap">
+            <div class="blog-img-placeholder"><i class="fas fa-baby"></i></div>
+            <span class="blog-cat" data-i18n="blog.filterWellness">Wellness</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date"><i class="fas fa-calendar"></i> March 18, 2025</span>
+            <h4><a href="#blog" data-i18n="blog.a5.title">TCM &amp; IVF: How to Maximize Your Transfer Success Rate</a></h4>
+            <p data-i18n="blog.a5.desc">Our clinical data shows a 38% improvement in IVF implantation rates when patients follow a structured TCM protocol in the 3 months prior to retrieval.</p>
+            <a href="#blog" class="blog-read-more"><span data-i18n="blog.readMore">Read Article</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="acupuncture">
+          <div class="blog-img-wrap">
+            <div class="blog-img-placeholder"><i class="fas fa-heartbeat"></i></div>
+            <span class="blog-cat" data-i18n="blog.filterAcu">Acupuncture</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date"><i class="fas fa-calendar"></i> February 22, 2025</span>
+            <h4><a href="#blog" data-i18n="blog.a6.title">Electroacupuncture for Neuropathic Pain: A Patient Guide</a></h4>
+            <p data-i18n="blog.a6.desc">Combining traditional needling with micro-current stimulation amplifies therapeutic effects for diabetic neuropathy, sciatica, and post-herpetic neuralgia.</p>
+            <a href="#blog" class="blog-read-more"><span data-i18n="blog.readMore">Read Article</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+      </div>
+      <div class="blog-cta">
+        <a href="#blog" class="btn btn-outline"><span data-i18n="blog.viewAll">View All Articles</span> <i class="fas fa-arrow-right"></i></a>
+        <a href="#" class="btn btn-ghost"><i class="fas fa-rss"></i> <span data-i18n="blog.subscribe">Subscribe to Newsletter</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT + MAP ═══════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="contact.tag">Find Us</p>
+        <h2 class="section-title" data-i18n="contact.title">Visit Our Clinic</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-detail">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>ZenRoot TCM Clinic</strong>
+              <p data-i18n-html="contact.address">123 Sukhumvit Soi 31<br />Watthana, Bangkok 10110<br />Thailand</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong data-i18n="contact.hoursLabel">Opening Hours</strong>
+              <p data-i18n-html="contact.hours">Monday – Friday: 9:00 AM – 7:00 PM<br />Saturday: 9:00 AM – 5:00 PM<br />Sunday: Closed</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong data-i18n="contact.phoneLabel">Phone &amp; WhatsApp</strong>
+              <p><a href="tel:+66917458589">091-745-8589</a></p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong data-i18n="contact.emailLabel">Email</strong>
+              <p><a href="mailto:topsoftware2026@gmail.com">topsoftware2026@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="transport-info">
+            <h4><i class="fas fa-subway"></i> <span data-i18n="contact.transport">Getting Here</span></h4>
+            <p data-i18n-html="contact.bts"><strong>BTS:</strong> Phrom Phong Station (Exit 3, 5 min walk)</p>
+            <p data-i18n-html="contact.parking"><strong>Parking:</strong> Free parking available in building</p>
+          </div>
+          <div class="contact-actions">
+            <a href="#booking" class="btn btn-primary"><i class="fas fa-calendar-check"></i> <span data-i18n="nav.bookNow">Book Now</span></a>
+            <a href="https://maps.google.com" class="btn btn-outline" target="_blank" rel="noopener"><i class="fas fa-directions"></i> <span data-i18n="contact.directions">Get Directions</span></a>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.5219614098!2d100.5632!3d13.7300!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQzJzQ4LjAiTiAxMDDCsDMzJzQ3LjUiRQ!5e0!3m2!1sen!2sth!4v1234567890"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="ZenRoot TCM Clinic Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <span class="logo-zh">禅根</span>
+            <span class="logo-en">ZenRoot <em>TCM Clinic</em></span>
+          </a>
+          <p data-i18n="footer.desc">Rooted in ancient wisdom, guided by modern science. Compassionate healing for the whole person.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="Line"><i class="fab fa-line"></i></a>
+          </div>
+          <div class="footer-cert">
+            <span><i class="fas fa-shield-alt"></i> <span data-i18n="footer.cert">Ministry of Health Licensed</span></span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-i18n="footer.treatments">Treatments</h5>
+          <ul>
+            <li><a href="#acupuncture" data-i18n="footer.acupuncture">Acupuncture</a></li>
+            <li><a href="#cupping" data-i18n="footer.cupping">Cupping Therapy</a></li>
+            <li><a href="#herbal" data-i18n="footer.herbal">Chinese Herbal Medicine</a></li>
+            <li><a href="#programs" data-i18n="footer.office">Office Syndrome</a></li>
+            <li><a href="#programs" data-i18n="footer.fertility">Fertility Support</a></li>
+            <li><a href="#programs" data-i18n="footer.antiaging">Anti-Aging</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-i18n="footer.clinic">Clinic</h5>
+          <ul>
+            <li><a href="#about" data-i18n="footer.doctors">Our Doctors</a></li>
+            <li><a href="#testimonials" data-i18n="footer.stories">Patient Stories</a></li>
+            <li><a href="#blog" data-i18n="footer.education">Education Hub</a></li>
+            <li><a href="#contact" data-i18n="footer.contactmap">Contact &amp; Map</a></li>
+            <li><a href="#" data-i18n="footer.faq">FAQ</a></li>
+            <li><a href="#" data-i18n="footer.insurance">Insurance Partners</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-i18n="footer.quickbook">Quick Book</h5>
+          <p class="footer-hours" data-i18n-html="footer.hours">Mon–Fri: 9AM–7PM<br />Saturday: 9AM–5PM</p>
+          <a href="#booking" class="btn btn-primary btn-block footer-book-btn">
+            <i class="fas fa-calendar-check"></i> <span data-i18n="footer.bookBtn">Book Appointment</span>
+          </a>
+          <a href="tel:+66917458589" class="footer-phone">
+            <i class="fas fa-phone"></i> 091-745-8589
+          </a>
+          <p class="footer-disclaimer" data-i18n="footer.disclaimer">For medical emergencies, please call 1669 or visit your nearest hospital.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">© 2025 ZenRoot TCM Clinic. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#" data-i18n="footer.terms">Terms of Service</a>
+          <a href="#" data-i18n="footer.cookies">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════ FLOATING ACTIONS ═══════════════════════════ -->
+  <div class="float-actions" id="floatActions">
+    <div class="float-label" data-i18n="float.chat">Chat with us</div>
+    <a href="https://wa.me/66917458589?text=Hello%20ZenRoot%20TCM%2C%20I'd%20like%20to%20book%20an%20appointment."
+       class="float-btn whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://line.me/ti/p/~zenroottcm"
+       class="float-btn line" target="_blank" rel="noopener" aria-label="Line">
+      <i class="fab fa-line"></i>
+    </a>
+    <a href="#booking" class="float-btn book-float" aria-label="Book appointment">
+      <i class="fas fa-calendar-plus"></i>
+    </a>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ═══════════════════════════ COOKIE BANNER ═══════════════════════════ -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-content">
+      <i class="fas fa-cookie-bite"></i>
+      <p><span data-i18n="cookie.text">We use cookies to personalize your experience and analyze website traffic.</span> <a href="#" data-i18n="cookie.learn">Learn more</a>.</p>
+      <div class="cookie-actions">
+        <button class="btn btn-primary btn-sm" id="cookieAccept" data-i18n="cookie.accept">Accept</button>
+        <button class="btn btn-ghost btn-sm" id="cookieDecline" data-i18n="cookie.decline">Decline</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
